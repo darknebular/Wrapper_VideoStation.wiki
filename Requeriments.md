@@ -9,4 +9,4 @@ Optional Packages
 MediaServer 1.1.0-0201 (and above) (**OPTIONAL and It isn't mandatory**)
 
 
-Don't worry If you forgot install something of these packages. The installer will tell you the missing dependencies at once.
+_Don't worry If you forgot install something of these packages. The installer will tell you the missing dependencies at once._
